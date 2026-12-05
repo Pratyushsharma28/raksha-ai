@@ -1,0 +1,6 @@
+{
+  "name": "RAKSHA AI",
+  "description": "AI-powered personal fraud emergency shield that identifies psychological manipulation in digital scams and guides users to safety.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
